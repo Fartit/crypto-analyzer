@@ -1,0 +1,7 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+crypto_report.json
+crypto_report.csv
